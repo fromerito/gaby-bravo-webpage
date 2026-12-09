@@ -29,9 +29,9 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
-body { margin: 0; background: var(--hueso); color: var(--tinta); font-family: var(--f-texto); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: var(--hueso); color: var(--tinta); font-family: var(--f-texto); font-size: 17px; line-height: 1.6; overflow-x: clip; -webkit-font-smoothing: antialiased; }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--hueso); }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--tinta); outline-offset: 3px; }
 .envoltura { max-width: var(--ancho); margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter-r); }
@@ -62,10 +62,10 @@ h1, h2, h3 { font-weight: 400; margin: 0; text-wrap: balance; }
 .cab.flota .logo img { height: 34px; }
 .cab .logo span { font-family: var(--f-display); font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: var(--tinta); padding-left: 12px; border-left: 1px solid var(--arena); line-height: 1.1; }
 .cab nav { display: flex; gap: 4px; }
-.cab nav a { position: relative; padding: 10px 12px; font-size: 15px; text-decoration: none; color: var(--tinta); transition: color .2s; }
+.cab nav a { position: relative; padding: 10px 12px; font-size: 15px; text-decoration: none; color: var(--tinta); white-space: nowrap; transition: color .2s; }
 .cab nav a::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 4px; height: 1.5px; background: var(--vino); transform: scaleX(0); transform-origin: center; transition: transform .3s cubic-bezier(.2,.8,.2,1); }
-.cab nav a:hover::after, .cab nav a[aria-current="true"]::after { transform: scaleX(1); }
-.cab nav a[aria-current="true"] { color: var(--vino); }
+.cab nav a:hover::after, .cab nav a[aria-current="page"]::after, .cab nav a[aria-current="true"]::after { transform: scaleX(1); }
+.cab nav a[aria-current="page"], .cab nav a[aria-current="true"] { color: var(--vino); }
 .cab .acciones { display: flex; align-items: center; gap: 8px; }
 .cab .btn { min-height: 44px; padding: 0 20px; font-size: 14px; }
 .cab .btn svg { width: 17px; height: 17px; }
@@ -91,17 +91,18 @@ h1, h2, h3 { font-weight: 400; margin: 0; text-wrap: balance; }
 .hoja .pie-hoja .btn { background: var(--hueso); color: var(--vino-hondo); min-height: 54px; }
 .hoja .pie-hoja small { text-align: center; color: var(--sobre-vino-suave); font-size: 13px; }
 body.sin-scroll { overflow: hidden; }
+@media (max-width: 1120px) { .cab nav a { padding: 10px 8px; font-size: 14px; } }
 @media (max-width: 1080px) { .cab .logo span { display: none; } }
 @media (max-width: 900px) { .cab nav { display: none; } .menu-btn { display: inline-flex; } .cab .envoltura { padding-left: 14px; padding-right: 8px; } }
 
 /* Portada */
-.portada { position: relative; }
+.portada { position: relative; overflow-x: clip; }
 .portada .envoltura { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: end; gap: 0; padding-block: clamp(24px, 4vw, 56px) clamp(48px, 6vw, 88px); }
 .portada .texto { position: relative; z-index: 2; padding-bottom: clamp(8px, 3vw, 40px); }
 .nombre { display: grid; line-height: .82; margin: 0; }
 .nombre .g { font-family: var(--f-script); font-size: clamp(110px, 15vw, 210px); color: var(--vino); margin-left: -.06em; }
 .nombre .b { font-family: var(--f-display); font-size: clamp(64px, 10.4vw, 150px); letter-spacing: -.01em; text-transform: uppercase; margin-top: -.18em; margin-right: clamp(-200px, -14vw, -60px); position: relative; }
-.portada .desc { font-family: var(--f-display); font-style: italic; font-size: clamp(19px, 1.8vw, 23px); margin: 22px 0 0; max-width: 24ch; line-height: 1.35; }
+.portada .desc { font-family: var(--f-display); font-style: italic; font-size: clamp(19px, 1.8vw, 23px); margin: 22px 0 0; max-width: 30ch; line-height: 1.35; }
 .portada .acciones { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; margin-top: 30px; }
 .portada .foto { position: relative; margin: 0; }
 .portada .foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; outline: 1px solid var(--tinta); outline-offset: 10px; }
@@ -529,3 +530,13 @@ body.con-bolsa { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); 
 @media (prefers-reduced-motion: reduce) { .acomp { animation: none; } }
 .acomp .ag-paso { background: var(--hueso); color: var(--vino); }
 .acomp .ag-paso button:hover { background: rgba(79,22,30,.08); }
+
+/* Landing Peinados en Lechería */
+.pcat-acciones { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; margin-top: 22px; }
+.pcat-acciones .btn { min-height: 46px; padding: 0 22px; font-size: 14px; }
+.sec-clara { padding-block: clamp(44px, 6vw, 76px); border-top: 1px solid var(--piedra); }
+.estilos-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+.estilo-card { padding: 20px; background: var(--hueso-claro); border: 1px solid var(--piedra); }
+.estilo-card h3 { font: 400 22px/1.2 var(--f-display); color: var(--vino); }
+.estilo-card p { margin: 10px 0 0; font-size: 15px; color: var(--tinta-suave); }
+@media (max-width: 900px) { .estilos-grid { grid-template-columns: minmax(0, 1fr); } }

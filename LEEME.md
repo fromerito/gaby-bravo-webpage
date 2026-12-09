@@ -5,6 +5,7 @@
 | Archivo | Para qué |
 | --- | --- |
 | `index.html` | Portada: promo, tarjetas de categorías, galería, pagos, políticas y contacto. |
+| `peinados-lecheria.html` | Landing pilar enfocada en peinados en Lechería, Barcelona y Puerto La Cruz. |
 | `novias.html`, `quinceaneras.html`, `eventos.html`, `cursos.html` | Una página por categoría, con sus servicios, precios y botón **Agregar**. Sirven de destino para los anuncios. |
 | `reservar.html` | **Mi reserva**: la clienta revisa lo que eligió, pone fecha, lugar (con mapa) y nombre, y se abre WhatsApp con el detalle, los totales, el descuento y el abono. |
 | `cotizar.html` | El cotizador de Gaby (no enlazado ni indexado). |
@@ -84,4 +85,4 @@ La clienta ve su cotización con la marca, el total, qué incluye cada servicio,
 
 ## Cambiar la estructura de las páginas
 
-Las páginas (`index.html`, `novias.html`… `reservar.html`) se arman con `python3 _fuente/build.py` a partir de las plantillas de `_fuente/src/` (cabecera, pie y el contenido de cada página). Solo hace falta para cambiar la estructura. Para precios, servicios, textos, fotos o la promo, basta con `datos.js`. La carpeta `_fuente/` no se publica en la web.
+Las páginas (`index.html`, `peinados-lecheria.html`, `novias.html`… `reservar.html`) se arman en HTML estático (SSG) con `node _fuente/build.js` (o `python3 _fuente/build.py`) a partir de las plantillas de `_fuente/src/` y los datos de `datos.js`. Si cambias precios o textos en `datos.js`, vuelve a correr el build para actualizar el HTML estático que lee Google. La carpeta `_fuente/` no se publica en la web.

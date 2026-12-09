@@ -28,9 +28,9 @@ window.GB = {
     estudio: "Estefania Valles Makeup Studio",
     direccion: "C. C. Costanera, Plaza 1, piso 3, local P3-02, Av. El Ejército, Barcelona, Anzoátegui",
     // Punto del estudio para medir la distancia del domicilio (C. C. Costanera, Barcelona).
-    coordenadas: [10.16093, -64.69238],
-    mapa: "https://maps.app.goo.gl/hY5GYC6g1P1t3pZL8",
-    atencion: "Con cita previa, en el estudio o a domicilio"
+    coordenadas: [10.16099, -64.69231],
+    mapa: "https://www.google.com/maps/place/Gaby+Bravo+Artist/@10.1609947,-64.6923136,17z/data=!4m6!3m5!1s0x8c2d73ea01aa68d1:0xaeeacc3a8505b9bf!8m2!3d10.1609947!4d-64.6923136!16s%2Fg%2F11z_kby1vz",
+    atencion: "Con cita previa en el estudio o a domicilio y hoteles en Lechería, Barcelona y Puerto La Cruz"
   },
 
   /* Promoción vigente. Se muestra sola entre "desde" y "hasta" (hora de Venezuela)
@@ -78,7 +78,7 @@ window.GB = {
       nombre: "Novias",
       script: "Novias",
       titulo2: "Tu gran día",
-      intro: "Peinado de alta durabilidad y maquillaje que aguanta toda la celebración. Antes del día hay una cita de asesoría para definir tu look.",
+      intro: "Peinado de alta durabilidad y maquillaje de novia en Lechería y Barcelona, pensados para aguantar toda la celebración. Antes del día hay una cita de asesoría presencial para definir tu look.",
       foto: "fotos/gaby-colocando-tocado.webp",
       fotoAlt: "Gaby colocando el tocado a una novia",
       servicios: [
@@ -110,7 +110,7 @@ window.GB = {
       nombre: "Quinceañeras",
       script: "Quince",
       titulo2: "Tu gran noche",
-      intro: "Peinado y maquillaje para la quinceañera, pensados para durar toda la fiesta y lucir en las fotos.",
+      intro: "Peinado y maquillaje para quinceañeras en Lechería y Barcelona, pensados para durar toda la fiesta y lucir en las fotos, en el estudio o a domicilio.",
       foto: "fotos/quince-ondas.webp",
       fotoAlt: "Quinceañera con ondas laterales y tiara",
       servicios: [
@@ -132,7 +132,7 @@ window.GB = {
       nombre: "Eventos",
       script: "Social",
       titulo2: "Eventos y sesiones",
-      intro: "Para invitadas, graduaciones, sesiones de fotos y cualquier noche que quieras recordar.",
+      intro: "Peinados sociales, ondas glam y maquillaje para invitadas, graduaciones y sesiones de fotos en Lechería y Barcelona, en el estudio o a domicilio.",
       foto: "fotos/maquillaje-glam.webp",
       fotoAlt: "Maquillaje de noche con sombra dorada y ondas",
       servicios: [
@@ -152,13 +152,13 @@ window.GB = {
       tarjeta: "fotos/gaby-peinando.webp",   // foto de la tarjeta en la portada
       portada: "fotos/gaby-colocando-tocado.webp",   // foto grande de su página
       pagina: "cursos.html",
-      seoTitulo: "Cursos de peinado en Barcelona y Lechería · Gaby Bravo",   // título que muestra Google
-      seoDesc: "Curso Profesional de Estilismo Social: aprende peinado de alta resistencia con Gaby Bravo en Barcelona, Anzoátegui. Clases personalizadas, práctica con modelo y certificado.",
+      seoTitulo: "Cursos de peinado en Lechería y Barcelona · Gaby Bravo",   // título que muestra Google
+      seoDesc: "Curso Profesional de Estilismo Social: aprende peinado de alta resistencia con Gaby Bravo para atender en Lechería y Barcelona. Clases personalizadas, práctica con modelo y certificado.",
       fotos: ["fotos/gaby-peinando.webp", "fotos/novia-tiara-proceso.webp", "fotos/gaby-colocando-tocado.webp"],
       nombre: "Cursos",
       script: "Cursos",
       titulo2: "Formación",
-      intro: "Aprende a peinar con la técnica que uso con mis novias. Clases personalizadas con práctica en modelo.",
+      intro: "Aprende a realizar peinados de alta resistencia en Lechería y Barcelona con la técnica que uso con mis novias. Clases personalizadas con práctica en modelo.",
       foto: "fotos/novia-tiara-proceso.webp",
       fotoAlt: "Gaby colocando una tiara durante el peinado de una novia",
       servicios: [
@@ -197,7 +197,10 @@ window.GB = {
     { src: "fotos/novia-espejo.webp", alt: "Novia sonriendo frente al espejo después del peinado", texto: "El momento del espejo" },
     { src: "fotos/gaby-colocando-tocado.webp", alt: "Gaby colocando el tocado a una novia", texto: "Colocación del tocado" },
     { src: "fotos/novia-recogido-trenza.webp", alt: "Recogido trenzado con tocado de novia", texto: "Recogido trenzado con tocado" },
-    { src: "fotos/gaby-peinando.webp", alt: "Gaby dando el toque final a un peinado", texto: "Toque final antes de salir" }
+    { src: "fotos/gaby-peinando.webp", alt: "Gaby dando el toque final a un peinado", texto: "Toque final antes de salir" },
+    { src: "fotos/gaby-semirrecogido.webp", alt: "Gaby Bravo realizando un semirrecogido pulido en el estudio", texto: "Semirrecogido pulido", ancho: "doble" },
+    { src: "fotos/novia-ondas-tenaza.webp", alt: "Elaboración de ondas de alta durabilidad con tenaza en peinado de novia", texto: "Ondas con tenaza" },
+    { src: "fotos/novia-tiara-proceso.webp", alt: "Gaby colocando una tiara en recogido bajo de novia", texto: "Fijación de tiara y recogido" }
   ],
 
   pagos: {
@@ -234,10 +237,11 @@ window.GB = {
   },
 
   faq: [
-    { p: "¿Vas a domicilio o al hotel?", r: "Sí. El traslado tiene un costo adicional según la zona; te lo indico en la cotización." },
+    { p: "¿Haces peinados a domicilio o en hoteles en Lechería?", r: "Sí. Atiendo a domicilio, en residencias y en hoteles de Lechería (El Morro, Playa Mansa, Av. Principal), Barcelona y Puerto La Cruz. El traslado tiene un costo adicional según la zona y te lo indico en la cotización." },
+    { p: "¿Qué estilos de peinados realizas?", r: "Ondas naturales, ondas glam o Hollywood, semirrecogidos, recogidos bajos y altos, coletas pulidas, trenzas y peinados para novias o quinceañeras con colocación de tiara, tocado, extensiones y velo." },
     { p: "¿Cuánto antes debo reservar mi boda?", r: "Lo ideal es apartar tu fecha en cuanto la tengas. La prueba de peinado y maquillaje se hace máximo 20 días antes." },
     { p: "¿Puedo traer mis propias extensiones?", r: "Sí, las coloco yo. Solo deben venir lavadas." },
-    { p: "¿Atiendes grupos o cortejos?", r: "Sí. Para grupos te envío una cotización con el total por persona y por servicio." },
-    { p: "¿Cuánto dura el peinado?", r: "Trabajo con técnicas de alta durabilidad: la idea es que el peinado llegue intacto al final de la noche." }
+    { p: "¿Atiendes grupos o cortejos?", r: "Sí. Para grupos y acompañantes (mamá, damas, cortejo) te envío una cotización con el total por persona y por servicio." },
+    { p: "¿Cuánto dura el peinado con el clima de Lechería?", r: "Trabajo con preparación térmica, espuma fijadora, laca líquida y sellado de alta resistencia para que las ondas o el recogido lleguen intactos hasta el día siguiente." }
   ]
 };

@@ -115,7 +115,12 @@
   const pintarCuenta = () => { const t = totales(); $$(".cuenta").forEach(c => { c.textContent = t.n; c.hidden = !t.n; }); };
   subs.push(pintarCuenta);
   if (hoja) {
-    $("#hoja-precios").innerHTML = cats.map(c => { const d = desde(c); return `<a href="${c.pagina}"><span>${esc(c.nombre)}</span><small>${d ? "desde " + dinero(d.final) : "Consultar"}</small></a>`; }).join("");
+    const hp = $("#hoja-precios");
+    if (hp && !hp.children.length) {
+      const minPeinado = catalogo.ONC ? dinero(catalogo.ONC.precio) : dinero(45);
+      hp.innerHTML = `<a href="peinados-lecheria.html"><span>Peinados en Lechería</span><small>desde ${minPeinado}</small></a>`
+        + cats.map(c => { const d = desde(c); return `<a href="${c.pagina}"><span>${esc(c.nombre)}</span><small>${d ? "desde " + dinero(d.final) : "Consultar"}</small></a>`; }).join("");
+    }
     const abrirMenu = si => { hoja.classList.toggle("abierta", si); hoja.inert = !si; document.body.classList.toggle("sin-scroll", si); $("#menu-abrir").setAttribute("aria-expanded", si); if (si) $("#menu-cerrar").focus(); else $("#menu-abrir").focus(); };
     $("#menu-abrir").addEventListener("click", () => abrirMenu(true));
     $("#menu-cerrar").addEventListener("click", () => abrirMenu(false));
@@ -144,7 +149,7 @@
   const tarjeta = c => {
     const d = desde(c);
     const p = !d ? "Consultar" : `desde <b>${dinero(d.lista)}</b>`;
-    return `<a class="tcat" href="${c.pagina}"><img src="${chica(c.tarjeta || c.foto)}" alt="" loading="lazy">
+    return `<a class="tcat" href="${c.pagina}"><img src="${chica(c.tarjeta || c.foto)}" alt="${esc(c.fotoAlt || c.nombre)}" loading="lazy" decoding="async">
       <span class="tcat-txt"><span class="tcat-s">${esc(c.script)}</span><span class="tcat-n">${esc(c.titulo2 || c.nombre)}</span><span class="tcat-p">${p}</span></span>
       ${enPromo(c) && d ? `<span class="tcat-sello">−${P.porcentaje}%</span>` : ""}</a>`;
   };
