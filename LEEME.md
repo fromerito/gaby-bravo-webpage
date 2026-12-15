@@ -36,7 +36,7 @@ El mensaje que llega a Gaby termina con "Te encontré por: instagram (promo-novi
 ## Dirección
 
 - Web: **https://gabybravoartist.com** (dominio en Cloudflare Registrar, a nombre de Gabriela Bravo).
-- DNS en Cloudflare, todos en "Solo DNS" (nube gris): 4 registros A de `@` a 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153 y un CNAME `www` → `fromerito.github.io`.
+- DNS en Cloudflare con proxy activo (nube naranja), SSL `Full (strict)`, `Smart Tiered Cache`, `Early Hints`, redirecciones `301` (`www → raíz` y `http → https` excluyendo `/.well-known/acme-challenge/`), y regla de caché de `1 month` para `/fotos/`, `/fonts/` e `/img/`. Registros: 4 `A` de `@` a 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153 y un `CNAME` `www` → `fromerito.github.io`.
 - El archivo `CNAME` de esta carpeta le dice a GitHub Pages cuál es el dominio. No lo borres.
 - Supabase (Authentication → URL Configuration): Site URL `https://gabybravoartist.com/cotizar.html`.
 
@@ -60,7 +60,7 @@ Edita `datos.js` → `categorias`. Cada servicio tiene un `cod` (código corto).
 2. Agrégala en `datos.js` → `galeria` con su texto. `ancho: "doble"` la hace grande.
 3. Para cambiar la foto de cada categoría de servicios, cambia `foto` en esa categoría. La foto de portada es `fotos/gaby-peinando.webp` (reemplaza el archivo con el mismo nombre).
 
-Pendiente: hoy la web tiene solo 3 fotos reales. Las mejores candidatas están en la carpeta "Fotos" de OneDrive y en las cotizaciones de Canva (novias, retrato con blazer vino).
+La galería principal cuenta con 15 fotos en `fotos/` y sus miniaturas en `fotos/sm/`.
 
 ## Enlaces cortos e historial (Supabase, ya configurado)
 

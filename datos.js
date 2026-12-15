@@ -49,7 +49,7 @@ window.GB = {
   },
 
   promo: {
-    activa: true,
+    activa: false,
     porcentaje: 10,
     desde: "2026-11-01",
     hasta: "2026-11-30",
@@ -72,13 +72,13 @@ window.GB = {
       tarjeta: "fotos/novia-espalda-mar.webp",   // foto de la tarjeta en la portada
       portada: "fotos/novia-perfil-laca.webp",   // foto grande de su página
       pagina: "novias.html",
-      seoTitulo: "Peinado y maquillaje de novia en Lechería y Barcelona · Gaby Bravo",   // título que muestra Google
-      seoDesc: "Peinado de alta durabilidad y maquillaje de novia en Lechería, Barcelona y Puerto La Cruz, en el estudio o a domicilio. Con cita de asesoría y prueba antes de la boda.",
+      seoTitulo: "Peinado y maquillaje de novia en Lechería, Anzoátegui · Gaby Bravo",   // título que muestra Google
+      seoDesc: "Peinado de alta durabilidad y maquillaje de novia en Lechería, Barcelona (Anzoátegui, Venezuela) y Puerto La Cruz, en estudio o a domicilio. Con asesoría y prueba previa.",
       fotos: ["fotos/novia-espalda-mar.webp", "fotos/novia-perfil-laca.webp", "fotos/novia-tocado-detalle.webp", "fotos/gaby-colocando-tocado.webp", "fotos/novia-espejo.webp", "fotos/novia-bata-tiara.webp", "fotos/novia-recogido-trenza.webp"],
       nombre: "Novias",
       script: "Novias",
       titulo2: "Tu gran día",
-      intro: "Peinado de alta durabilidad y maquillaje de novia en Lechería y Barcelona, pensados para aguantar toda la celebración. Antes del día hay una cita de asesoría presencial para definir tu look.",
+      intro: "Peinado de alta durabilidad y maquillaje de novia en Lechería y Barcelona (Anzoátegui, Venezuela), pensados para aguantar toda la celebración. Incluye cita de asesoría presencial antes de tu boda.",
       foto: "fotos/gaby-colocando-tocado.webp",
       fotoAlt: "Gaby colocando el tocado a una novia",
       servicios: [
@@ -104,13 +104,13 @@ window.GB = {
       tarjeta: "fotos/quince-ondas.webp",   // foto de la tarjeta en la portada
       portada: "fotos/quince-ondas.webp",   // foto grande de su página
       pagina: "quinceaneras.html",
-      seoTitulo: "Peinado y maquillaje de quinceañera en Lechería y Barcelona · Gaby Bravo",   // título que muestra Google
-      seoDesc: "Peinado y maquillaje para quinceañeras en Lechería, Barcelona y Puerto La Cruz, pensados para durar toda la fiesta y lucir en las fotos. En el estudio o a domicilio.",
+      seoTitulo: "Peinado y maquillaje de quinceañera en Lechería, Anzoátegui · Gaby Bravo",   // título que muestra Google
+      seoDesc: "Peinado y maquillaje para quinceañeras en Lechería, Barcelona (Anzoátegui, Venezuela) y Puerto La Cruz, pensados para durar toda la fiesta y lucir en las fotos.",
       fotos: ["fotos/quince-ondas.webp", "fotos/trenza-rosa.webp", "fotos/ondas-retro.webp"],
       nombre: "Quinceañeras",
       script: "Quince",
       titulo2: "Tu gran noche",
-      intro: "Peinado y maquillaje para quinceañeras en Lechería y Barcelona, pensados para durar toda la fiesta y lucir en las fotos, en el estudio o a domicilio.",
+      intro: "Peinado y maquillaje para quinceañeras en Lechería y Barcelona (Anzoátegui, Venezuela), pensados para durar toda la fiesta y lucir en las fotos, en el estudio o a domicilio.",
       foto: "fotos/quince-ondas.webp",
       fotoAlt: "Quinceañera con ondas laterales y tiara",
       servicios: [
@@ -126,13 +126,13 @@ window.GB = {
       tarjeta: "fotos/maquillaje-glam.webp",   // foto de la tarjeta en la portada
       portada: "fotos/maquillaje-glam.webp",   // foto grande de su página
       pagina: "eventos.html",
-      seoTitulo: "Peinado y maquillaje para eventos en Lechería y Barcelona · Gaby Bravo",   // título que muestra Google
-      seoDesc: "Peinado social, ondas y maquillaje para invitadas, graduaciones y sesiones de fotos en Lechería, Barcelona y Puerto La Cruz. En el estudio o a domicilio.",
+      seoTitulo: "Peinado y maquillaje para eventos en Lechería, Anzoátegui · Gaby Bravo",   // título que muestra Google
+      seoDesc: "Peinado social, ondas y maquillaje para invitadas, graduaciones y sesiones en Lechería, Barcelona (Anzoátegui, Venezuela) y Puerto La Cruz. En estudio o a domicilio.",
       fotos: ["fotos/maquillaje-glam.webp", "fotos/ondas-retro.webp", "fotos/trenza-rosa.webp", "fotos/gaby-peinando.webp"],
       nombre: "Eventos",
       script: "Social",
       titulo2: "Eventos y sesiones",
-      intro: "Peinados sociales, ondas glam y maquillaje para invitadas, graduaciones y sesiones de fotos en Lechería y Barcelona, en el estudio o a domicilio.",
+      intro: "Peinados sociales, ondas glam y maquillaje para invitadas, graduaciones y sesiones de fotos en Lechería y Barcelona (Anzoátegui, Venezuela), en el estudio o a domicilio.",
       foto: "fotos/maquillaje-glam.webp",
       fotoAlt: "Maquillaje de noche con sombra dorada y ondas",
       servicios: [
@@ -152,13 +152,13 @@ window.GB = {
       tarjeta: "fotos/gaby-peinando.webp",   // foto de la tarjeta en la portada
       portada: "fotos/gaby-colocando-tocado.webp",   // foto grande de su página
       pagina: "cursos.html",
-      seoTitulo: "Cursos de peinado en Lechería y Barcelona · Gaby Bravo",   // título que muestra Google
-      seoDesc: "Curso Profesional de Estilismo Social: aprende peinado de alta resistencia con Gaby Bravo para atender en Lechería y Barcelona. Clases personalizadas, práctica con modelo y certificado.",
+      seoTitulo: "Cursos de peinado en Lechería, Anzoátegui · Gaby Bravo",   // título que muestra Google
+      seoDesc: "Curso Profesional de Estilismo Social: aprende peinado de alta resistencia con Gaby Bravo en Anzoátegui, Venezuela (Lechería y Barcelona). Clases personalizadas y certificado.",
       fotos: ["fotos/gaby-peinando.webp", "fotos/novia-tiara-proceso.webp", "fotos/gaby-colocando-tocado.webp"],
       nombre: "Cursos",
       script: "Cursos",
       titulo2: "Formación",
-      intro: "Aprende a realizar peinados de alta resistencia en Lechería y Barcelona con la técnica que uso con mis novias. Clases personalizadas con práctica en modelo.",
+      intro: "Aprende a realizar peinados de alta resistencia en Lechería y Barcelona (Anzoátegui, Venezuela) con la técnica que uso con mis novias. Clases personalizadas con práctica en modelo.",
       foto: "fotos/novia-tiara-proceso.webp",
       fotoAlt: "Gaby colocando una tiara durante el peinado de una novia",
       servicios: [

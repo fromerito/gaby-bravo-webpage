@@ -7,7 +7,7 @@ const path = require("path");
 
 const R = path.dirname(__dirname);
 const SRC = path.join(__dirname, "src");
-const V = "20261209a";
+const V = "20261215a";
 const SITIO = "https://gabybravoartist.com";
 
 global.window = {};
@@ -123,10 +123,11 @@ const hojaPreciosHTML = `<a href="peinados-lecheria.html"><span>Peinados en Lech
     return `<a href="${c.pagina}"><span>${esc(c.nombre)}</span><small>${min == null ? "Consultar" : "desde " + dinero(min)}</small></a>`;
   }).join("");
 
+const estadoSchema = { "@type": "AdministrativeArea", name: "Anzoátegui", containedInPlace: { "@type": "Country", name: "Venezuela" } };
 const areaServedSchema = [
-  { "@type": "City", name: "Lechería", containedInPlace: { "@type": "AdministrativeArea", name: "Anzoátegui" } },
-  { "@type": "City", name: "Barcelona", containedInPlace: { "@type": "AdministrativeArea", name: "Anzoátegui" } },
-  { "@type": "City", name: "Puerto La Cruz", containedInPlace: { "@type": "AdministrativeArea", name: "Anzoátegui" } }
+  { "@type": "City", name: "Lechería", containedInPlace: estadoSchema },
+  { "@type": "City", name: "Barcelona", containedInPlace: estadoSchema },
+  { "@type": "City", name: "Puerto La Cruz", containedInPlace: estadoSchema }
 ];
 
 const negocioSchema = {
@@ -134,7 +135,7 @@ const negocioSchema = {
   "@id": `${SITIO}/#negocio`,
   name: "Gaby Bravo Artist",
   alternateName: G.marca,
-  description: "Especialista en peinados de alta durabilidad y maquillaje profesional en Lechería, Barcelona y Puerto La Cruz.",
+  description: "Especialista en peinados de alta durabilidad y maquillaje profesional en Lechería, Barcelona y Puerto La Cruz, Anzoátegui, Venezuela.",
   url: `${SITIO}/`,
   image: `${SITIO}/img/og.jpg`,
   telephone: "+58 424-8454819",
@@ -203,7 +204,7 @@ const offerCatalogSchema = (name, url, servs) => ({
 function head(titulo, desc, ruta, img, extra = "") {
   const url = `${SITIO}/${ruta}`;
   return `<!doctype html>
-<html lang="es">
+<html lang="es-VE">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -213,6 +214,7 @@ function head(titulo, desc, ruta, img, extra = "") {
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:image" content="${SITIO}/${img}">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="es_VE">
 <meta property="og:url" content="${url}">
 <link rel="canonical" href="${url}">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -283,8 +285,8 @@ const ldIndex = {
 };
 paginas.index = pagina(
   "index",
-  "Peinados y maquillaje en Lechería y Barcelona · Gaby Bravo",
-  "Peinados de alta durabilidad (ondas, recogidos, novias) y maquillaje profesional en Lechería, Barcelona y Puerto La Cruz. En estudio o a domicilio. Reserva por WhatsApp.",
+  "Peinados y maquillaje en Lechería, Anzoátegui · Gaby Bravo",
+  "Peinados de alta durabilidad (ondas, recogidos, novias) y maquillaje profesional en Lechería, Barcelona (Anzoátegui, Venezuela) y Puerto La Cruz. En estudio o a domicilio.",
   "img/og.jpg",
   cuerpoIndex,
   "inicio.js",
@@ -312,7 +314,7 @@ const peinadosOtras = catsWeb.map(c => renderTarjeta(c, true)).join("");
 const cuerpoPeinados = src("peinados.html")
   .replace("{{PEINADOS_DESDE}}", `Desde ${precioHTML(peinadosMin)}`)
   .replace("{{PEINADOS_SERVS}}", renderServicios(peinadosServs))
-  .replace("{{PEINADOS_NOTA}}", esc(`${G.notaPrecio} Servicio a domicilio en Lechería (El Morro, Playa Mansa, Av. Principal, hoteles y residencias) con costo adicional según la zona.`))
+  .replace("{{PEINADOS_NOTA}}", esc(`${G.notaPrecio} Servicio a domicilio en Lechería, Anzoátegui, Venezuela (El Morro, Playa Mansa, Av. Principal, hoteles y residencias) con costo adicional según la zona.`))
   .replace("{{PEINADOS_TIRA}}", renderTira(peinadosTiraFotos))
   .replace("{{PEINADOS_FAQ}}", renderFaq(G.faq))
   .replace("{{PEINADOS_OTRAS}}", peinadosOtras);
@@ -327,8 +329,8 @@ const ldPeinados = {
 };
 paginas["peinados-lecheria"] = pagina(
   "peinados-lecheria",
-  "Peinados en Lechería · Ondas, recogidos y novias · Gaby Bravo",
-  "Peinados de alta durabilidad en Lechería, Barcelona y Puerto La Cruz: ondas glam, ondas naturales, recogidos, trenzas y novias. Atención a domicilio, hoteles o estudio.",
+  "Peinados en Lechería, Anzoátegui · Ondas, recogidos y novias · Gaby Bravo",
+  "Peinados de alta durabilidad en Lechería, Anzoátegui, Venezuela: ondas glam, ondas naturales, recogidos, trenzas y novias. Atención a domicilio, hoteles o estudio.",
   "fotos/gaby-semirrecogido.webp",
   cuerpoPeinados,
   "categoria.js",
